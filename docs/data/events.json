@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:25:05.500596+00:00",
+  "generated_at": "2026-12-08T09:23:28.062373+00:00",
   "events": [
     {
       "id": "0xa74f5328517db0e030a5e62edc800e37bd36ca6e455571b14e8bb2b0dd38d700",
@@ -1081,6 +1081,25 @@
       ]
     },
     {
+      "id": "0x6a820c8e9c255146b60561b40c65ffcc475c6371db8b044753d3d3f0d99a8300",
+      "title": "Aston Villa FC vs. Paris Saint-Germain FC",
+      "slug": "ucl-ast-psg-2026-12-08",
+      "outcomes": [
+        {
+          "token_id": "42543844984357199824920782891875136445579668439923386174325624679366031507497",
+          "name": "Aston Villa FC"
+        },
+        {
+          "token_id": "45990574003324153136031978593364276055788581831338402896474317620365043346079",
+          "name": "Draw (Aston Villa FC vs. Paris Saint-Germain FC)"
+        },
+        {
+          "token_id": "21199537151558591661215791753673569468241597559505089605994729613756881514284",
+          "name": "Paris Saint-Germain FC"
+        }
+      ]
+    },
+    {
       "id": "0xb9aa4595bbe8ca1ecceeb16d24fb5df6d27d4e2116787ad874ff31f682bdb400",
       "title": "Presidential Election Winner 2028",
       "slug": "presidential-election-winner-2028",
@@ -1596,25 +1615,6 @@
         {
           "token_id": "102942177842314078984029840491211530375874563285953230070351014432141832760927",
           "name": "Other"
-        }
-      ]
-    },
-    {
-      "id": "0x6a820c8e9c255146b60561b40c65ffcc475c6371db8b044753d3d3f0d99a8300",
-      "title": "Aston Villa FC vs. Paris Saint-Germain FC",
-      "slug": "ucl-ast-psg-2026-12-08",
-      "outcomes": [
-        {
-          "token_id": "42543844984357199824920782891875136445579668439923386174325624679366031507497",
-          "name": "Aston Villa FC"
-        },
-        {
-          "token_id": "45990574003324153136031978593364276055788581831338402896474317620365043346079",
-          "name": "Draw (Aston Villa FC vs. Paris Saint-Germain FC)"
-        },
-        {
-          "token_id": "21199537151558591661215791753673569468241597559505089605994729613756881514284",
-          "name": "Paris Saint-Germain FC"
         }
       ]
     }
