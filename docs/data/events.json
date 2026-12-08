@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:21:24.440841+00:00",
+  "generated_at": "2026-12-08T18:24:46.399888+00:00",
   "events": [
     {
       "id": "0xa74f5328517db0e030a5e62edc800e37bd36ca6e455571b14e8bb2b0dd38d700",
@@ -1586,6 +1586,25 @@
       ]
     },
     {
+      "id": "0xae34d21686839feefe5b4e87fdf8a6ce27e802ffde338f06cb206504d29bf500",
+      "title": "Villarreal CF vs. Sabah FK",
+      "slug": "ucl-vil-sf-2026-12-08",
+      "outcomes": [
+        {
+          "token_id": "114801816492195511945989443969168762978321451133749908387387022537920214399821",
+          "name": "Villarreal CF"
+        },
+        {
+          "token_id": "51807988240361760435514029809048504763134032653366249626879956881579028139260",
+          "name": "Draw (Villarreal CF vs. Sabah FK)"
+        },
+        {
+          "token_id": "5074222285885203531331725959056467800336077357582669250739973156402302560755",
+          "name": "Sabah FK"
+        }
+      ]
+    },
+    {
       "id": "0x92d1b74804b050058e3d335250f7a6c20b352e0de7e83b63e60e6a3c1c90a300",
       "title": "Next General Secretary of the Chinese Communist Party?",
       "slug": "next-general-secretary-of-the-chinese-communist-party",
@@ -1983,25 +2002,6 @@
         {
           "token_id": "21199537151558591661215791753673569468241597559505089605994729613756881514284",
           "name": "Paris Saint-Germain FC"
-        }
-      ]
-    },
-    {
-      "id": "0xae34d21686839feefe5b4e87fdf8a6ce27e802ffde338f06cb206504d29bf500",
-      "title": "Villarreal CF vs. Sabah FK",
-      "slug": "ucl-vil-sf-2026-12-08",
-      "outcomes": [
-        {
-          "token_id": "114801816492195511945989443969168762978321451133749908387387022537920214399821",
-          "name": "Villarreal CF"
-        },
-        {
-          "token_id": "51807988240361760435514029809048504763134032653366249626879956881579028139260",
-          "name": "Draw (Villarreal CF vs. Sabah FK)"
-        },
-        {
-          "token_id": "5074222285885203531331725959056467800336077357582669250739973156402302560755",
-          "name": "Sabah FK"
         }
       ]
     }
