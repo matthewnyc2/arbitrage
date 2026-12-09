@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:25:26.209695+00:00",
+  "generated_at": "2026-12-09T19:20:46.938354+00:00",
   "events": [
     {
       "id": "0xa74f5328517db0e030a5e62edc800e37bd36ca6e455571b14e8bb2b0dd38d700",
@@ -586,6 +586,25 @@
       ]
     },
     {
+      "id": "0x114855bce21a3481aecf407e5107a5dc24697b7c48ced1038f1bf2be6ca61a00",
+      "title": "ŠK Slovan Bratislava vs. FK Shakhtar Donetsk",
+      "slug": "ucl-sba-shd-2026-12-09",
+      "outcomes": [
+        {
+          "token_id": "60970840341492015081619037626792309221609896905429498373201460123855316632930",
+          "name": "ŠK Slovan Bratislava"
+        },
+        {
+          "token_id": "41001786093910466456225259188804877888640248677041743612643356464448953108685",
+          "name": "Draw (ŠK Slovan Bratislava vs. FK Shakhtar Donetsk)"
+        },
+        {
+          "token_id": "46957897781718681283119192897103458687032387947517906332834541958557118972143",
+          "name": "FK Shakhtar Donetsk"
+        }
+      ]
+    },
+    {
       "id": "0xb9aa4595bbe8ca1ecceeb16d24fb5df6d27d4e2116787ad874ff31f682bdb400",
       "title": "Presidential Election Winner 2028",
       "slug": "presidential-election-winner-2028",
@@ -1101,25 +1120,6 @@
         {
           "token_id": "102942177842314078984029840491211530375874563285953230070351014432141832760927",
           "name": "Other"
-        }
-      ]
-    },
-    {
-      "id": "0x114855bce21a3481aecf407e5107a5dc24697b7c48ced1038f1bf2be6ca61a00",
-      "title": "ŠK Slovan Bratislava vs. FK Shakhtar Donetsk",
-      "slug": "ucl-sba-shd-2026-12-09",
-      "outcomes": [
-        {
-          "token_id": "60970840341492015081619037626792309221609896905429498373201460123855316632930",
-          "name": "ŠK Slovan Bratislava"
-        },
-        {
-          "token_id": "41001786093910466456225259188804877888640248677041743612643356464448953108685",
-          "name": "Draw (ŠK Slovan Bratislava vs. FK Shakhtar Donetsk)"
-        },
-        {
-          "token_id": "46957897781718681283119192897103458687032387947517906332834541958557118972143",
-          "name": "FK Shakhtar Donetsk"
         }
       ]
     },
