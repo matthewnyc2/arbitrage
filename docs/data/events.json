@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T20:24:31.346465+00:00",
+  "generated_at": "2026-12-15T21:23:45.265718+00:00",
   "events": [
     {
       "id": "0x2f5b09591c9aca3a466286d56eb29c2ef4e43e86fcb8b7d298b87adb81517600",
@@ -818,6 +818,25 @@
       ]
     },
     {
+      "id": "1512592",
+      "title": "Real Zaragoza vs. FC Barcelona",
+      "slug": "cdr-zar-fcb-2026-12-15",
+      "outcomes": [
+        {
+          "token_id": "1195986451570720446313853160661111156761368174471660416723512073605062066176",
+          "name": "Real Zaragoza"
+        },
+        {
+          "token_id": "1195986451570720446313853160661111156761368174471660416723512073605062066432",
+          "name": "Draw (Real Zaragoza vs. FC Barcelona)"
+        },
+        {
+          "token_id": "1195986451570720446313853160661111156761368174471660416723512073605062066688",
+          "name": "FC Barcelona"
+        }
+      ]
+    },
+    {
       "id": "0xb9aa4595bbe8ca1ecceeb16d24fb5df6d27d4e2116787ad874ff31f682bdb400",
       "title": "Presidential Election Winner 2028",
       "slug": "presidential-election-winner-2028",
@@ -1337,25 +1356,6 @@
       ]
     },
     {
-      "id": "1512592",
-      "title": "Real Zaragoza vs. FC Barcelona",
-      "slug": "cdr-zar-fcb-2026-12-15",
-      "outcomes": [
-        {
-          "token_id": "1195986451570720446313853160661111156761368174471660416723512073605062066176",
-          "name": "Real Zaragoza"
-        },
-        {
-          "token_id": "1195986451570720446313853160661111156761368174471660416723512073605062066432",
-          "name": "Draw (Real Zaragoza vs. FC Barcelona)"
-        },
-        {
-          "token_id": "1195986451570720446313853160661111156761368174471660416723512073605062066688",
-          "name": "FC Barcelona"
-        }
-      ]
-    },
-    {
       "id": "0x45ec1f7704d0ddd047e70443e830028d8801671283883ad1b46a29659488b600",
       "title": "Venezuela leader end of 2026?",
       "slug": "venezuela-leader-end-of-2026",
@@ -1587,6 +1587,25 @@
         {
           "token_id": "43757844790585991868420216435825152758222391268877639613468742717698709079297",
           "name": "Other"
+        }
+      ]
+    },
+    {
+      "id": "1530800",
+      "title": "Manchester City FC vs. Bradford City AFC",
+      "slug": "efl-mnc-bra-2026-12-15",
+      "outcomes": [
+        {
+          "token_id": "1285780542562158692887387993047657629453274322251726717919689705068435603456",
+          "name": "Manchester City FC"
+        },
+        {
+          "token_id": "1285780542562158692887387993047657629453274322251726717919689705068435603712",
+          "name": "Draw (Manchester City FC vs. Bradford City AFC)"
+        },
+        {
+          "token_id": "1285780542562158692887387993047657629453274322251726717919689705068435603968",
+          "name": "Bradford City AFC"
         }
       ]
     }
