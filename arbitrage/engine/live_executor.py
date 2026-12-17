@@ -20,11 +20,13 @@ from dataclasses import dataclass
 from datetime import UTC, datetime
 from decimal import Decimal
 from pathlib import Path
+from typing import Any
+from urllib.parse import urlparse
 
 from loguru import logger
 
 from ..book.l2 import BookRegistry
-from ..config import Mode, settings
+from ..config import Mode, Settings, settings
 from ..db import db_conn
 from ..models import Basket, BasketStatus, Fill, Opportunity, OrderType, Side
 
@@ -104,6 +106,51 @@ async def risk_gate(opp: Opportunity, limits: RiskLimits) -> None:
                 raise RiskDenied(f"daily loss stop hit: pnl={pnl}")
 
 
+def build_builder_config(cfg: Settings | None = None) -> Any:
+    """Return an optional Polymarket BuilderConfig, or None when unconfigured."""
+    active = cfg or settings
+    signing_url = (active.builder_signing_url or "").strip()
+    if signing_url:
+        parsed = urlparse(signing_url)
+        host = (parsed.hostname or "").lower()
+        is_loopback = host in {"localhost", "127.0.0.1", "::1"}
+        if not parsed.netloc or (parsed.scheme != "https" and not (parsed.scheme == "http" and is_loopback)):
+            raise ValueError(
+                "ARB_BUILDER_SIGNING_URL must use https:// (or http:// strictly for localhost/127.0.0.1)"
+            )
+        token_raw = active.builder_signing_token.get_secret_value().strip() if active.builder_signing_token else ""
+        from py_builder_signing_sdk.config import BuilderConfig
+        from py_builder_signing_sdk.sdk_types import RemoteBuilderConfig
+
+        return BuilderConfig(
+            remote_builder_config=RemoteBuilderConfig(
+                url=signing_url,
+                token=token_raw or None,
+            )
+        )
+
+    b_key = active.builder_api_key.get_secret_value().strip() if active.builder_api_key else ""
+    b_sec = active.builder_api_secret.get_secret_value().strip() if active.builder_api_secret else ""
+    b_pass = active.builder_api_passphrase.get_secret_value().strip() if active.builder_api_passphrase else ""
+    if any((b_key, b_sec, b_pass)):
+        if not (b_key and b_sec and b_pass):
+            raise ValueError(
+                "Local Builder credentials require ARB_BUILDER_API_KEY, ARB_BUILDER_API_SECRET, and ARB_BUILDER_API_PASSPHRASE together"
+            )
+        from py_builder_signing_sdk.config import BuilderConfig
+        from py_builder_signing_sdk.sdk_types import BuilderApiKeyCreds
+
+        return BuilderConfig(
+            local_builder_creds=BuilderApiKeyCreds(
+                key=b_key,
+                secret=b_sec,
+                passphrase=b_pass,
+            )
+        )
+
+    return None
+
+
 class LiveExecutor:
     """Signs and submits orders. Requires MODE=live and wallet credentials."""
 
@@ -141,6 +188,7 @@ class LiveExecutor:
                 api_secret=settings.api_secret.get_secret_value(),
                 api_passphrase=settings.api_passphrase.get_secret_value(),
             )
+        builder_config = build_builder_config()
         self._clob = ClobClient(
             host=settings.clob_host,
             key=pk,
@@ -148,6 +196,7 @@ class LiveExecutor:
             signature_type=settings.signature_type,
             funder=settings.funder_address,
             creds=creds,
+            builder_config=builder_config,
         )
         if creds is None:
             self._clob.set_api_creds(self._clob.create_or_derive_api_creds())

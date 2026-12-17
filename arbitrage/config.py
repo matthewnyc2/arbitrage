@@ -36,6 +36,12 @@ class Settings(BaseSettings):
     api_secret: SecretStr | None = None
     api_passphrase: SecretStr | None = None
 
+    builder_signing_url: str | None = None
+    builder_signing_token: SecretStr | None = None
+    builder_api_key: SecretStr | None = None
+    builder_api_secret: SecretStr | None = None
+    builder_api_passphrase: SecretStr | None = None
+
     min_net_edge_bps: int = 50
     max_basket_usd: Decimal = Field(default=Decimal("50"))
     max_open_baskets: int = 3
