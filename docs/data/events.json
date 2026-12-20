@@ -1,25 +1,6 @@
 {
-  "generated_at": "2026-12-20T20:23:09.949826+00:00",
+  "generated_at": "2026-12-20T21:22:14.312472+00:00",
   "events": [
-    {
-      "id": "1550769",
-      "title": "FC Schalke 04 vs. Borussia Mönchengladbach",
-      "slug": "bun-s04-moe-2026-12-20",
-      "outcomes": [
-        {
-          "token_id": "950864012472277113680920891217732797543934993022327480188179854524961259520",
-          "name": "FC Schalke 04"
-        },
-        {
-          "token_id": "950864012472277113680920891217732797543934993022327480188179854524961259776",
-          "name": "Draw (FC Schalke 04 vs. Borussia Mönchengladbach)"
-        },
-        {
-          "token_id": "950864012472277113680920891217732797543934993022327480188179854524961260032",
-          "name": "Borussia Mönchengladbach"
-        }
-      ]
-    },
     {
       "id": "1551368",
       "title": "Atalanta BC vs. SSC Napoli",
