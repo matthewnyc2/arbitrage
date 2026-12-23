@@ -1,25 +1,6 @@
 {
-  "generated_at": "2026-12-22T23:20:32.031845+00:00",
+  "generated_at": "2026-12-23T00:37:45.186925+00:00",
   "events": [
-    {
-      "id": "1562201",
-      "title": "Sporting CP vs. Estoril Praia",
-      "slug": "por-spo-est-2026-12-22",
-      "outcomes": [
-        {
-          "token_id": "1079429337290609911018527460339725148090394995809075409171299689814625878016",
-          "name": "Sporting CP"
-        },
-        {
-          "token_id": "1079429337290609911018527460339725148090394995809075409171299689814625878272",
-          "name": "Draw (Sporting CP vs. Estoril Praia)"
-        },
-        {
-          "token_id": "1079429337290609911018527460339725148090394995809075409171299689814625878528",
-          "name": "Estoril Praia"
-        }
-      ]
-    },
     {
       "id": "0x2f5b09591c9aca3a466286d56eb29c2ef4e43e86fcb8b7d298b87adb81517600",
       "title": "Fed Decision in January?",
