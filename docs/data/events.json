@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:20:52.937980+00:00",
+  "generated_at": "2026-12-26T11:20:36.659464+00:00",
   "events": [
     {
       "id": "0xdb7fd06931d5f8cec574bc6423d97f0c3a77e814e9b45119084f90e5a1632200",
@@ -536,25 +536,6 @@
         {
           "token_id": "1111307164614290040793870950136910544279371128983467248334815577603603169792",
           "name": "Liverpool FC"
-        }
-      ]
-    },
-    {
-      "id": "1551540",
-      "title": "Western Sydney Wanderers FC vs. Newcastle United Jets FC",
-      "slug": "aus-wsw-new-2026-12-26",
-      "outcomes": [
-        {
-          "token_id": "923775844680102796607254304559555497168861597653671011027020271072047005696",
-          "name": "Western Sydney Wanderers FC"
-        },
-        {
-          "token_id": "923775844680102796607254304559555497168861597653671011027020271072047005952",
-          "name": "Draw (Western Sydney Wanderers FC vs. Newcastle United Jets FC)"
-        },
-        {
-          "token_id": "923775844680102796607254304559555497168861597653671011027020271072047006208",
-          "name": "Newcastle United Jets FC"
         }
       ]
     },
