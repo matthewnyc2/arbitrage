@@ -1,25 +1,6 @@
 {
-  "generated_at": "2026-12-27T18:21:45.536342+00:00",
+  "generated_at": "2026-12-27T19:20:51.790322+00:00",
   "events": [
-    {
-      "id": "1587419",
-      "title": "Manchester United FC vs. Nottingham Forest FC",
-      "slug": "epl-mun-not-2026-12-27",
-      "outcomes": [
-        {
-          "token_id": "1200399828837118405056838557272773747992783766496166398665077218257802362880",
-          "name": "Manchester United FC"
-        },
-        {
-          "token_id": "1200399828837118405056838557272773747992783766496166398665077218257802363136",
-          "name": "Draw (Manchester United FC vs. Nottingham Forest FC)"
-        },
-        {
-          "token_id": "1200399828837118405056838557272773747992783766496166398665077218257802363392",
-          "name": "Nottingham Forest FC"
-        }
-      ]
-    },
     {
       "id": "0x2c3d7e0eee6f058be3006baabf0d54a07da254ba47fe6e3e095e7990c7814700",
       "title": "Democratic Presidential Nominee 2028",
@@ -567,6 +548,25 @@
       ]
     },
     {
+      "id": "1588108",
+      "title": "Crystal Palace FC vs. Arsenal FC",
+      "slug": "epl-cry-ars-2026-12-27",
+      "outcomes": [
+        {
+          "token_id": "1326496644523141207073729577492564624836469972637674421400272723650881257472",
+          "name": "Crystal Palace FC"
+        },
+        {
+          "token_id": "1326496644523141207073729577492564624836469972637674421400272723650881257728",
+          "name": "Draw (Crystal Palace FC vs. Arsenal FC)"
+        },
+        {
+          "token_id": "1326496644523141207073729577492564624836469972637674421400272723650881257984",
+          "name": "Arsenal FC"
+        }
+      ]
+    },
+    {
       "id": "0xdb7fd06931d5f8cec574bc6423d97f0c3a77e814e9b45119084f90e5a1632200",
       "title": "French Presidential Election Winner",
       "slug": "next-french-presidential-election",
@@ -1082,25 +1082,6 @@
         {
           "token_id": "9413831911589624152909445933637812736481915593747340635341037084585735811929",
           "name": "Person CQ"
-        }
-      ]
-    },
-    {
-      "id": "1588108",
-      "title": "Crystal Palace FC vs. Arsenal FC",
-      "slug": "epl-cry-ars-2026-12-27",
-      "outcomes": [
-        {
-          "token_id": "1326496644523141207073729577492564624836469972637674421400272723650881257472",
-          "name": "Crystal Palace FC"
-        },
-        {
-          "token_id": "1326496644523141207073729577492564624836469972637674421400272723650881257728",
-          "name": "Draw (Crystal Palace FC vs. Arsenal FC)"
-        },
-        {
-          "token_id": "1326496644523141207073729577492564624836469972637674421400272723650881257984",
-          "name": "Arsenal FC"
         }
       ]
     },
@@ -1655,161 +1636,6 @@
         {
           "token_id": "1350181286190391627027045518385124410596711503560655588791103658547195414016",
           "name": "55%+"
-        }
-      ]
-    },
-    {
-      "id": "1587670",
-      "title": "Manchester United FC vs. Nottingham Forest FC - Exact Score",
-      "slug": "epl-mun-not-2026-12-27-exact-score",
-      "outcomes": [
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462393344",
-          "name": "Manchester United FC 0 - 0 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462393600",
-          "name": "Manchester United FC 0 - 1 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462393856",
-          "name": "Manchester United FC 1 - 0 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462394112",
-          "name": "Manchester United FC 0 - 2 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462394368",
-          "name": "Manchester United FC 1 - 1 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462394624",
-          "name": "Manchester United FC 2 - 0 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462394880",
-          "name": "Manchester United FC 0 - 3 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462395136",
-          "name": "Manchester United FC 1 - 2 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462395392",
-          "name": "Manchester United FC 2 - 1 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462395648",
-          "name": "Manchester United FC 3 - 0 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462395904",
-          "name": "Manchester United FC 0 - 4 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462396160",
-          "name": "Manchester United FC 1 - 3 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462396416",
-          "name": "Manchester United FC 2 - 2 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462396672",
-          "name": "Manchester United FC 3 - 1 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462396928",
-          "name": "Manchester United FC 4 - 0 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462397184",
-          "name": "Manchester United FC 0 - 5 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462397440",
-          "name": "Manchester United FC 1 - 4 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462397696",
-          "name": "Manchester United FC 2 - 3 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462397952",
-          "name": "Manchester United FC 3 - 2 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462398208",
-          "name": "Manchester United FC 4 - 1 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462398464",
-          "name": "Manchester United FC 5 - 0 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462398720",
-          "name": "Manchester United FC 1 - 5 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462398976",
-          "name": "Manchester United FC 2 - 4 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462399232",
-          "name": "Manchester United FC 3 - 3 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462399488",
-          "name": "Manchester United FC 4 - 2 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462399744",
-          "name": "Manchester United FC 5 - 1 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462400000",
-          "name": "Manchester United FC 2 - 5 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462400256",
-          "name": "Manchester United FC 3 - 4 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462400512",
-          "name": "Manchester United FC 4 - 3 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462400768",
-          "name": "Manchester United FC 5 - 2 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462401024",
-          "name": "Manchester United FC 3 - 5 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462401280",
-          "name": "Manchester United FC 4 - 4 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462401536",
-          "name": "Manchester United FC 5 - 3 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462401792",
-          "name": "Manchester United FC 4 - 5 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462402048",
-          "name": "Manchester United FC 5 - 4 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462402304",
-          "name": "Manchester United FC 5 - 5 Nottingham Forest FC"
-        },
-        {
-          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462402560",
-          "name": "Any Other Score"
         }
       ]
     }
