@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T17:20:24.454004+00:00",
+  "generated_at": "2026-12-27T18:21:45.536342+00:00",
   "events": [
     {
       "id": "1587419",
@@ -1086,6 +1086,25 @@
       ]
     },
     {
+      "id": "1588108",
+      "title": "Crystal Palace FC vs. Arsenal FC",
+      "slug": "epl-cry-ars-2026-12-27",
+      "outcomes": [
+        {
+          "token_id": "1326496644523141207073729577492564624836469972637674421400272723650881257472",
+          "name": "Crystal Palace FC"
+        },
+        {
+          "token_id": "1326496644523141207073729577492564624836469972637674421400272723650881257728",
+          "name": "Draw (Crystal Palace FC vs. Arsenal FC)"
+        },
+        {
+          "token_id": "1326496644523141207073729577492564624836469972637674421400272723650881257984",
+          "name": "Arsenal FC"
+        }
+      ]
+    },
+    {
       "id": "0xb9aa4595bbe8ca1ecceeb16d24fb5df6d27d4e2116787ad874ff31f682bdb400",
       "title": "Presidential Election Winner 2028",
       "slug": "presidential-election-winner-2028",
@@ -1601,6 +1620,196 @@
         {
           "token_id": "102942177842314078984029840491211530375874563285953230070351014432141832760927",
           "name": "Other"
+        }
+      ]
+    },
+    {
+      "id": "1565978",
+      "title": "Serbia Presidential Election First Round: Turnout? (Lower Strikes)",
+      "slug": "serbia-presidential-election-first-round-turnout-lower-strikes",
+      "outcomes": [
+        {
+          "token_id": "1350181286190391627027045518385124410596711503560655588791103658547195412480",
+          "name": "<30%"
+        },
+        {
+          "token_id": "1350181286190391627027045518385124410596711503560655588791103658547195412736",
+          "name": "30-35%"
+        },
+        {
+          "token_id": "1350181286190391627027045518385124410596711503560655588791103658547195412992",
+          "name": "35-40%"
+        },
+        {
+          "token_id": "1350181286190391627027045518385124410596711503560655588791103658547195413248",
+          "name": "40-45%"
+        },
+        {
+          "token_id": "1350181286190391627027045518385124410596711503560655588791103658547195413504",
+          "name": "45-50%"
+        },
+        {
+          "token_id": "1350181286190391627027045518385124410596711503560655588791103658547195413760",
+          "name": "50-55%"
+        },
+        {
+          "token_id": "1350181286190391627027045518385124410596711503560655588791103658547195414016",
+          "name": "55%+"
+        }
+      ]
+    },
+    {
+      "id": "1587670",
+      "title": "Manchester United FC vs. Nottingham Forest FC - Exact Score",
+      "slug": "epl-mun-not-2026-12-27-exact-score",
+      "outcomes": [
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462393344",
+          "name": "Manchester United FC 0 - 0 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462393600",
+          "name": "Manchester United FC 0 - 1 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462393856",
+          "name": "Manchester United FC 1 - 0 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462394112",
+          "name": "Manchester United FC 0 - 2 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462394368",
+          "name": "Manchester United FC 1 - 1 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462394624",
+          "name": "Manchester United FC 2 - 0 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462394880",
+          "name": "Manchester United FC 0 - 3 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462395136",
+          "name": "Manchester United FC 1 - 2 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462395392",
+          "name": "Manchester United FC 2 - 1 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462395648",
+          "name": "Manchester United FC 3 - 0 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462395904",
+          "name": "Manchester United FC 0 - 4 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462396160",
+          "name": "Manchester United FC 1 - 3 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462396416",
+          "name": "Manchester United FC 2 - 2 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462396672",
+          "name": "Manchester United FC 3 - 1 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462396928",
+          "name": "Manchester United FC 4 - 0 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462397184",
+          "name": "Manchester United FC 0 - 5 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462397440",
+          "name": "Manchester United FC 1 - 4 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462397696",
+          "name": "Manchester United FC 2 - 3 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462397952",
+          "name": "Manchester United FC 3 - 2 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462398208",
+          "name": "Manchester United FC 4 - 1 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462398464",
+          "name": "Manchester United FC 5 - 0 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462398720",
+          "name": "Manchester United FC 1 - 5 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462398976",
+          "name": "Manchester United FC 2 - 4 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462399232",
+          "name": "Manchester United FC 3 - 3 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462399488",
+          "name": "Manchester United FC 4 - 2 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462399744",
+          "name": "Manchester United FC 5 - 1 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462400000",
+          "name": "Manchester United FC 2 - 5 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462400256",
+          "name": "Manchester United FC 3 - 4 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462400512",
+          "name": "Manchester United FC 4 - 3 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462400768",
+          "name": "Manchester United FC 5 - 2 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462401024",
+          "name": "Manchester United FC 3 - 5 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462401280",
+          "name": "Manchester United FC 4 - 4 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462401536",
+          "name": "Manchester United FC 5 - 3 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462401792",
+          "name": "Manchester United FC 4 - 5 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462402048",
+          "name": "Manchester United FC 5 - 4 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462402304",
+          "name": "Manchester United FC 5 - 5 Nottingham Forest FC"
+        },
+        {
+          "token_id": "1038393978998857603758602477456529883479478825296549277495916236760462402560",
+          "name": "Any Other Score"
         }
       ]
     }
