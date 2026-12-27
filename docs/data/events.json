@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T08:22:35.358921+00:00",
+  "generated_at": "2026-12-27T09:21:03.343479+00:00",
   "events": [
     {
       "id": "0xb9aa4595bbe8ca1ecceeb16d24fb5df6d27d4e2116787ad874ff31f682bdb400",
@@ -1586,6 +1586,25 @@
       ]
     },
     {
+      "id": "1557045",
+      "title": "Melbourne City FC vs. Auckland FC",
+      "slug": "aus-mct-auc-2026-12-27",
+      "outcomes": [
+        {
+          "token_id": "1013846561899721478016090910050371741683477120142529659324945830489603702784",
+          "name": "Melbourne City FC"
+        },
+        {
+          "token_id": "1013846561899721478016090910050371741683477120142529659324945830489603703040",
+          "name": "Draw (Melbourne City FC vs. Auckland FC)"
+        },
+        {
+          "token_id": "1013846561899721478016090910050371741683477120142529659324945830489603703296",
+          "name": "Auckland FC"
+        }
+      ]
+    },
+    {
       "id": "0x1ce409cd4dcd5ff2162b678656d921b8113055f62febc3eb0a32f749980a7200",
       "title": "Highest grossing movie in 2026?",
       "slug": "highest-grossing-movie-in-2026",
@@ -1816,21 +1835,21 @@
       ]
     },
     {
-      "id": "1557045",
-      "title": "Melbourne City FC vs. Auckland FC",
-      "slug": "aus-mct-auc-2026-12-27",
+      "id": "1587016",
+      "title": "Coventry City FC vs. Chelsea FC",
+      "slug": "epl-cov-che-2026-12-27",
       "outcomes": [
         {
-          "token_id": "1013846561899721478016090910050371741683477120142529659324945830489603702784",
-          "name": "Melbourne City FC"
+          "token_id": "1319216239134138896615389984571352070200329427137843147292939631960497586176",
+          "name": "Coventry City FC"
         },
         {
-          "token_id": "1013846561899721478016090910050371741683477120142529659324945830489603703040",
-          "name": "Draw (Melbourne City FC vs. Auckland FC)"
+          "token_id": "1319216239134138896615389984571352070200329427137843147292939631960497586432",
+          "name": "Draw (Coventry City FC vs. Chelsea FC)"
         },
         {
-          "token_id": "1013846561899721478016090910050371741683477120142529659324945830489603703296",
-          "name": "Auckland FC"
+          "token_id": "1319216239134138896615389984571352070200329427137843147292939631960497586688",
+          "name": "Chelsea FC"
         }
       ]
     }
