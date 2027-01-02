@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:27:02.222180+00:00",
+  "generated_at": "2027-01-02T07:21:11.440291+00:00",
   "events": [
     {
       "id": "0x2f5b09591c9aca3a466286d56eb29c2ef4e43e86fcb8b7d298b87adb81517600",
@@ -1063,25 +1063,6 @@
         {
           "token_id": "102942177842314078984029840491211530375874563285953230070351014432141832760927",
           "name": "Other"
-        }
-      ]
-    },
-    {
-      "id": "1588676",
-      "title": "Wellington Phoenix FC vs. Newcastle United Jets FC",
-      "slug": "aus-wel-new-2027-01-01",
-      "outcomes": [
-        {
-          "token_id": "1161916308425081626599054854345924987734364167073377169353838296175923429376",
-          "name": "Wellington Phoenix FC"
-        },
-        {
-          "token_id": "1161916308425081626599054854345924987734364167073377169353838296175923429632",
-          "name": "Draw (Wellington Phoenix FC vs. Newcastle United Jets FC)"
-        },
-        {
-          "token_id": "1161916308425081626599054854345924987734364167073377169353838296175923429888",
-          "name": "Newcastle United Jets FC"
         }
       ]
     },
