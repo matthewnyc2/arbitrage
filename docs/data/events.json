@@ -1,6 +1,25 @@
 {
-  "generated_at": "2027-01-02T13:20:55.552979+00:00",
+  "generated_at": "2027-01-02T14:20:44.773918+00:00",
   "events": [
+    {
+      "id": "1616095",
+      "title": "Brighton & Hove Albion FC vs. Manchester United FC",
+      "slug": "epl-bri-mun-2027-01-02",
+      "outcomes": [
+        {
+          "token_id": "1076525586951806715637262224181201142332841790184432314538007103382919053312",
+          "name": "Brighton & Hove Albion FC"
+        },
+        {
+          "token_id": "1076525586951806715637262224181201142332841790184432314538007103382919053568",
+          "name": "Draw (Brighton & Hove Albion FC vs. Manchester United FC)"
+        },
+        {
+          "token_id": "1076525586951806715637262224181201142332841790184432314538007103382919053824",
+          "name": "Manchester United FC"
+        }
+      ]
+    },
     {
       "id": "0x2f5b09591c9aca3a466286d56eb29c2ef4e43e86fcb8b7d298b87adb81517600",
       "title": "Fed Decision in January?",
@@ -544,25 +563,6 @@
         {
           "token_id": "56276407178137464106155902677779647430650342076032000643690644026940603132442",
           "name": "Other"
-        }
-      ]
-    },
-    {
-      "id": "1616095",
-      "title": "Brighton & Hove Albion FC vs. Manchester United FC",
-      "slug": "epl-bri-mun-2027-01-02",
-      "outcomes": [
-        {
-          "token_id": "1076525586951806715637262224181201142332841790184432314538007103382919053312",
-          "name": "Brighton & Hove Albion FC"
-        },
-        {
-          "token_id": "1076525586951806715637262224181201142332841790184432314538007103382919053568",
-          "name": "Draw (Brighton & Hove Albion FC vs. Manchester United FC)"
-        },
-        {
-          "token_id": "1076525586951806715637262224181201142332841790184432314538007103382919053824",
-          "name": "Manchester United FC"
         }
       ]
     },
@@ -1601,6 +1601,25 @@
         {
           "token_id": "9413831911589624152909445933637812736481915593747340635341037084585735811929",
           "name": "Person CQ"
+        }
+      ]
+    },
+    {
+      "id": "1616149",
+      "title": "Rayo Vallecano de Madrid vs. Club Atlético de Madrid",
+      "slug": "lal-ray-mad-2027-01-02",
+      "outcomes": [
+        {
+          "token_id": "1216865871593103675426774088769977941934916585698119213950387602261129822208",
+          "name": "Rayo Vallecano de Madrid"
+        },
+        {
+          "token_id": "1216865871593103675426774088769977941934916585698119213950387602261129822464",
+          "name": "Draw (Rayo Vallecano de Madrid vs. Club Atlético de Madrid)"
+        },
+        {
+          "token_id": "1216865871593103675426774088769977941934916585698119213950387602261129822720",
+          "name": "Club Atlético de Madrid"
         }
       ]
     }
